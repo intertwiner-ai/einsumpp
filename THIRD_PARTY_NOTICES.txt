@@ -1,8 +1,8 @@
 Third-party notices for einsum++
 
 The einsumpp package contains code from the projects below, from header files that are compiled into the extension module
-(einsumpp/_core). This file reproduces their notices and licenses. It does not apply to einsum++ itself, which is covered by the
-einsum++ Trial License.
+(einsumpp/_core) and, on Linux, from libraries that are linked into the daemon (einsumpp/_bin/einsum++_daemon). This file reproduces
+their notices and licenses. It does not apply to einsum++ itself, which is covered by the einsum++ Trial License.
 
   1. PyTorch                     BSD 3-Clause License
   2. pybind11                    BSD 3-Clause License
@@ -11,6 +11,7 @@ einsum++ Trial License.
      and Boost                   Boost Software License 1.0
   5. Mersenne Twister            BSD 3-Clause License
   6. pythoncapi_compat           Zero-Clause BSD License
+  7. NVIDIA CUDA Runtime         NVIDIA Software License Agreement (Linux packages only)
 
 Items 3 to 6 are contained in the header files of PyTorch.
 
@@ -466,3 +467,25 @@ THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH RE
 OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR
 ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS
 ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+
+====================================================================================================
+7. NVIDIA CUDA Runtime (Linux packages only)
+   https://developer.nvidia.com/cuda-toolkit
+====================================================================================================
+
+Copyright (c) 1993-2024 NVIDIA Corporation. All rights reserved.
+
+In the packages for Linux, the program einsumpp/_bin/einsum++_daemon contains parts of the NVIDIA CUDA
+Toolkit 12 in object code form: the CUDA runtime (libcudart_static) and the CUDA device runtime
+(libcudadevrt). The packages for macOS do not contain them.
+
+These parts are the property of NVIDIA Corporation and are distributed under the NVIDIA Software License
+Agreement and CUDA Supplement, https://docs.nvidia.com/cuda/eula. You may use them only as part of
+einsum++. You may not distribute them separately, modify them, reverse engineer, decompile or disassemble
+them, or remove copyright or other proprietary notices from them. They are provided "as is", without
+warranty of any kind, and NVIDIA is not liable for any damages that arise from their use.
+
+The CUDA Toolkit that einsum++ uses to compile code for the GPU is not part of this package. You install
+it yourself, under NVIDIA's terms. einsum++ is not sponsored or endorsed by NVIDIA. NVIDIA and CUDA are
+trademarks of NVIDIA Corporation.

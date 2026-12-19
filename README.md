@@ -26,8 +26,8 @@ To find out which version of PyTorch you have, run `python -c "import torch; pri
 
 | | Supported |
 |---|---|
-| **PyTorch** | 2.7 to 2.15 |
-| **Python** | 3.9 to 3.14, as far as your PyTorch version supports it |
+| **PyTorch** | 2.7 to 2.16 |
+| **Python** | 3.9 to 3.15, as far as your PyTorch version supports it |
 | **macOS** | Apple silicon, CPU only. macOS 11 or later, or macOS 14 or later with PyTorch 2.12 and above |
 | **Linux** | x86_64, CPU and NVIDIA GPUs |
 

@@ -79,6 +79,24 @@ einsum++ runs entirely on your computer and does not send any data.
   einsum expression, the sizes of the tensors, the complete error message, and the output of
   `python -c "import einsumpp; einsumpp.show_config()"`. Issues are public, so please leave out anything confidential.
 
+## Paper
+
+The algorithms behind einsum++ are described in the paper
+[einsum++: An Optimizing Generalized Einsum Compiler](https://arxiv.org/abs/2612.36277) (arXiv:2612.36277). If you use einsum++ in your
+research, please cite it:
+
+```bibtex
+@misc{kondor2026einsumpp,
+  title         = {einsum++: An Optimizing Generalized Einsum Compiler},
+  author        = {Risi Kondor},
+  year          = {2026},
+  eprint        = {2612.36277},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2612.36277}
+}
+```
+
 ## License
 
 Copyright (c) 2026 Intertwiner Inc. All rights reserved. einsum++ is proprietary software, see [LICENSE.txt](LICENSE.txt). It contains

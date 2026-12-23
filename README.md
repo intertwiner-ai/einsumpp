@@ -68,13 +68,13 @@ the same expressions are used many times, for example in a training loop.
 * You may use it for non-commercial personal projects, for academic research and teaching, and to evaluate it in a company. Use in
   production is not included.
 
-The [license](LICENSE.txt) has the exact terms. For anything else, please contact us at [intertwiner.ai](https://intertwiner.ai).
+The [license](LICENSE.txt) has the exact terms. For anything else, please contact us at [info@intertwiner.ai](mailto:info@intertwiner.ai).
 
 einsum++ runs entirely on your computer and does not send any data.
 
 ## Documentation and help
 
-* The documentation is at [intertwiner.ai/einsumpp](https://intertwiner.ai/einsumpp).
+* The documentation is at [intertwiner.ai/einsumpp/docs](https://intertwiner.ai/einsumpp/docs/).
 * Please report problems and suggestions under [Issues](https://github.com/intertwiner-ai/einsumpp/issues). It helps to include the
   einsum expression, the sizes of the tensors, the complete error message, and the output of
   `python -c "import einsumpp; einsumpp.show_config()"`. Issues are public, so please leave out anything confidential.
